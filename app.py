@@ -247,7 +247,7 @@ st.write("""
 st.markdown("---")
 st.markdown("""
 ### 📚 Data & Academic Info
-- **Data Source**: Yahoo Finance (2015–2024)
+- **Data Source**: WRDS (2015–2024)
 - **Cleaning Method**: Median imputation, outlier clipping, NaN removal
 - **Tool Built for**: ACC102 Track4 Individual Assignment
 """)
